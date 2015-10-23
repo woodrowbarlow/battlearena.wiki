@@ -5,13 +5,13 @@ This game requires at least one XBox360 controller plugged into your PC. If you 
     * Keyboard: WASD or Arrow keys
  * **Jump**
     * Controller: A button or Up on the Directional Pad
-	* Keyboard: W key or Up Arrow key
+	* Keyboard: Spacebar
  * **Melee Attack**
     * Controller: B button or Left Trigger
-    * Keyboard: Shift Key
+    * Keyboard: Control key
  * **Weapon Attack**
     * Controller: Y button or Right Trigger
-    * Keyboard: Spacebar
+    * Keyboard: Shift key
  * **Special Attack**:
     * Controller: X button or Y button
     * Keyboard: Control key or Tab key
