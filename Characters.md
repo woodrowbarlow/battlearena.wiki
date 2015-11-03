@@ -6,7 +6,7 @@
     * Stats: 75% movement speed, 75% damage rate, 150% basic melee strength, 15 second special cooldown.
     * Animations: idle, walk, run, standing jump, running jump, climb ladder, basic melee, dazed, groundpound.
     * Tapping special causes Ruff to stomp the ground with his foot, sending a shockwave out 5 meters radially from his location. Any characters within this radius who are not airborne will be stunned for 2 seconds.
- * **Aerie** the fey. She can fly, and divebombs her enemies.
+ * **Aerie** the canary. She can fly, and divebombs her enemies.
     * Stats: 150% jump height.
     * Animations: idle, walk, run, standing jump, running jump, climb ladder, basic melee, dazed, divebomb.
     * Tapping jump while in midair gives an additional half-height jump. This can be done up to three times before Aerie needs to land.
